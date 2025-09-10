@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AM Real Estate Group</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css" />
+    <style>
+      body {
+        background-color: #f9f9f9;
+      }
+      header.hero {
+        background: url('https://source.unsplash.com/1600x900/?house,home') center/cover no-repeat;
+        color: white;
+        text-align: center;
+        padding: 6rem 1rem;
+        border-radius: 0 0 1rem 1rem;
+      }
+      header.hero h1 {
+        font-size: 2.8rem;
+        margin-bottom: 1rem;
+      }
+      header.hero p {
+        font-size: 1.3rem;
+        max-width: 700px;
+        margin: auto;
+      }
+      form.lead-form input {
+        margin-bottom: 0.5rem;
+      }
+      form.lead-form button {
+        margin-top: 0.5rem;
+      }
+      section[aria-label="Subscribe example"] {
+        background: #eef2f7;
+        padding: 2rem 0;
+        margin-top: 3rem;
+        border-radius: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="container-fluid">
+      <ul>
+        <li><strong>AM Real Estate Group</strong></li>
+      </ul>
+      <ul>
+        <li><a href="#benefits">Why Us</a></li>
+        <li><a href="#lead">Get Offer</a></li>
+        <li><a href="#subscribe" role="button">Contact</a></li>
+      </ul>
+    </nav>
+
+    <header class="hero">
+      <h1>Sell Your Home Fast for Cash</h1>
+      <p>We buy homes in any condition. No fees. No commissions. We pay all closing costs and close on your schedule.</p>
+    </header>
+
+    <main class="container">
+      <div class="grid">
+        <section id="benefits">
+          <hgroup>
+            <h2>Why Choose AM Real Estate Group?</h2>
+            <h3>We make selling simple</h3>
+          </hgroup>
+          <p>Our mission is to make the home-selling process stress-free. Whether you’re facing foreclosure, relocating, or just want to sell quickly, we provide a fair cash offer and flexible closing timeline.</p>
+          <figure>
+            <img src="https://source.unsplash.com/1200x800/?happy,family,house" alt="Happy family in front of house" />
+            <figcaption><a href="https://unsplash.com" target="_blank">Photo via Unsplash</a></figcaption>
+          </figure>
+          <h3>Cash Offers</h3>
+          <p>Receive a fair cash offer for your home with no hidden fees.</p>
+          <h3>We Pay Closing Costs</h3>
+          <p>You don’t have to worry about any additional expenses—we cover them all.</p>
+          <h3>Close On Your Schedule</h3>
+          <p>We work with your timeline so you can move when you’re ready.</p>
+        </section>
+      </div>
+
+      <div class="grid" id="lead">
+        <section>
+          <hgroup>
+            <h2>Request Your Cash Offer</h2>
+            <h3>Fill out the form below</h3>
+          </hgroup>
+          <form class="grid lead-form">
+            <input type="text" id="name" name="name" placeholder="Full Name" aria-label="Full Name" required />
+            <input type="tel" id="phone" name="phone" placeholder="Phone Number" aria-label="Phone Number" required />
+            <input type="text" id="address" name="address" placeholder="Property Address" aria-label="Property Address" required />
+            <button type="submit" onclick="event.preventDefault()">Get My Cash Offer</button>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <section aria-label="Subscribe example" id="subscribe">
+      <div class="container">
+        <article>
+          <hgroup>
+            <h2>Stay Connected</h2>
+            <h3>Get updates and tips about selling your home</h3>
+          </hgroup>
+          <form class="grid">
+            <input type="text" id="firstname" name="firstname" placeholder="First Name" aria-label="First Name" required />
+            <input type="email" id="email" name="email" placeholder="Email Address" aria-label="Email Address" required />
+            <button type="submit" onclick="event.preventDefault()">Subscribe</button>
+          </form>
+        </article>
+      </div>
+    </section>
+
+    <footer class="container">
+      <small>
+        <a href="#">Privacy Policy</a> • <a href="#">Terms of Service</a>
+      </small>
+    </footer>
+  </body>
+</html>
